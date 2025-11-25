@@ -4,6 +4,8 @@
 - **Language:**: Java 8
 - **Framework:**: libGDX
 
+![DeepDiver Logo](lwjgl3/src/main/resources/diverLogo.png)
+
 **Overview**
 - **Description:**: DeepDiver is a small 2D game where the player controls a diver and navigates underwater hazards and collectibles. The main idea is to beat the best score by diving into the underwater abyss. The codebase follows a typical libGDX multi-module layout with game logic in the `core` module and a desktop/lwjgl3 launcher in the `lwjgl3` module.
 
