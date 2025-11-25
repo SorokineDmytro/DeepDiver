@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="fr.deepDiver.Friendly.FriendlyTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2025-11-21T14:09:25.805Z" hostname="MacBook-Pro-de-Dmytro.local" time="0.007">
+  <properties/>
+  <testcase name="testDraw()" classname="fr.deepDiver.Friendly.FriendlyTest" time="0.001"/>
+  <testcase name="testConstructorAndGetters()" classname="fr.deepDiver.Friendly.FriendlyTest" time="0.002"/>
+  <testcase name="testDispose()" classname="fr.deepDiver.Friendly.FriendlyTest" time="0.001"/>
+  <testcase name="testSetDirection()" classname="fr.deepDiver.Friendly.FriendlyTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
